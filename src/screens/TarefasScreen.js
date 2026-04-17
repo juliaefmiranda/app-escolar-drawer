@@ -8,17 +8,17 @@ export default function TarefasScreen() {
 
             <View style={styles.tarefasBox}>
                 <Text style={styles.tarefaTitulo}>Entregar atividade de lógica</Text>
-                <Text style={styles.tarefasDescricao}>Finalizar exercícios e enviar no sistema.</Text>
+                <Text style={styles.tarefasDescricao}>Finalizar exercícios e enviar no sistema</Text>
             </View>
 
             <View style={styles.tarefasBox}>
                 <Text style={styles.tarefaTitulo}>Revisar navegação</Text>
-                <Text style={styles.tarefasDescricao}>Testar Drawer Navigation no app.</Text>
+                <Text style={styles.tarefasDescricao}>Testar Drawer Navigation no app</Text>
             </View>
 
             <View style={styles.tarefasBox}>
                 <Text style={styles.tarefaTitulo}>Atualizar projeto</Text>
-                <Text style={styles.tarefasDescricao}>Subir alterações no GitHub.</Text>
+                <Text style={styles.tarefasDescricao}>Subir alterações no GitHub</Text>
             </View>
         </View>
     );
@@ -30,6 +30,7 @@ const styles = StyleSheet.create({
         alignItems: 'center',
         backgroundColor: '#f0f4ff',
         padding: 20,
+        justifyContent: 'center'
     },
     emoji: {
         fontSize: 48,
